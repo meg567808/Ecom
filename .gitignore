@@ -1,5 +1,4 @@
 node_modules/
 .env
+dist/
 uploads/
-client/node_modules/
-E-commerce-clone/node_modules/
