@@ -1,0 +1,5 @@
+node_modules/
+.env
+uploads/
+client/node_modules/
+E-commerce-clone/node_modules/
